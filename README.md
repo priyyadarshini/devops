@@ -2,7 +2,9 @@ DevOps Assignment:
 
 Project Overview:
 
-This project demonstrates containerization and infrastructure provisioning for a full-stack application using Docker and Terraform.
+This project demonstrates containerization of a full-stack application using Docker and Docker Compose. 
+Terraform configuration files are included for AWS infrastructure provisioning. 
+Due to billing constraints, AWS resources were not deployed, but the Terraform code structure is complete and ready for execution.
 
 Deployment Status:
 Application succesfully containerized using Docker
